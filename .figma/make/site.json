@@ -1,0 +1,10 @@
+{
+  "description": "Turn creative ideas into clear visual concepts, helping users explore, refine, and share their vision.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
