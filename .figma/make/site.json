@@ -1,5 +1,8 @@
 {
-  "description": "Turn creative ideas into clear visual concepts, helping users explore, refine, and share their vision.",
+  "description": "HOMIRA — find, view, and reserve houses across the Philippines.",
+  "icons": {
+    "icon": "/favicon.svg"
+  },
   "robots": {
     "index": false
   },
